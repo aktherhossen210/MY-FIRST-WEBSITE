@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Picture Element</title>
+</head>
+<body>
+    <h1>The Picture Element is really awesome.</h1>
+    <p>It let's us serve up completely different images depending on the situation at our hand.</p>
+
+    <picture>
+        <source media="(min-width:960px)"
+                srcset="catImages/all-business-large.jpg 534w,
+                        catImages/all-business-large@2x.jpg 1068w,
+                        catImages/all-business-large@3x.webp 1602w"
+                sizes="50vw">
+        <source
+                media="(min-width:600px)"
+                srcset="catImages/all-business-medium.jpg 474w,
+                        catImages/all-business-medium@2x.jpg 984w,
+                        catImages/all-business-medium@3x.jpg 1422w"
+            
+        >
+        <source
+              srcset="catImages/all-business-small.jpg 273w,
+                      catImages/all-business-small@2x.jpg 546w,
+                      catImages/all-business-small@3x.jpg 819w"
+        >
+
+
+        <img src="catImages/all-business-small.jpg" alt="this cat is all business">
+    </picture>
+</body>
+</html>
